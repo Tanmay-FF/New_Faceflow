@@ -1,0 +1,10 @@
+.vscode/
+__pycache__/
+crop_output_buffalo_style/
+output*/
+with_buffer/
+dummy/
+venv_new-faceflow/
+
+full_pipeline_inference*.py
+*.7z

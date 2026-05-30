@@ -1,0 +1,7 @@
+numpy==2.4.6
+onnxruntime==1.24.1
+onnxruntime_extensions==0.14.0
+onnxruntime_gpu==1.24.1
+opencv_python==4.13.0.92
+opencv_python_headless==4.13.0.92
+skimage==0.0
