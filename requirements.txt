@@ -1,7 +1,6 @@
-numpy==2.4.6
+numpy==2.2.6
 onnxruntime==1.24.1
-onnxruntime_extensions==0.14.0
-onnxruntime_gpu==1.24.1
-opencv_python==4.13.0.92
-opencv_python_headless==4.13.0.92
-skimage==0.0
+# onnxruntime-gpu==1.24.1
+onnxruntime-extensions==0.14.0
+opencv-python-headless==4.11.0.86   # or opencv-python, not both
+scikit-image==0.25.2
